@@ -1,0 +1,19 @@
+﻿# Entornos virtuales
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Configuración local
+.env
+*.env
+.DS_Store
+*.sqlite3
+
+# Archivos temporales / sistema
+*.log
+*.tmp
+*.bak
+.vscode/
+.idea/

@@ -1,0 +1,14 @@
+{
+  "server_port": 8000,
+  "voice_provider": "vozmia",
+  "voice_id": "NachoMX",
+  "tts_language": "es-MX",
+  "smtp_sender": "maria@evolucioni3.com",
+  "catalyst_url": "https://api.catalyst.zoho.com/ai3/open-proposal-fields",
+  "unreal_bridge": {
+    "enabled": true,
+    "port": 9000,
+    "method": "http",
+    "endpoint": "http://localhost:5050/play"
+  }
+}

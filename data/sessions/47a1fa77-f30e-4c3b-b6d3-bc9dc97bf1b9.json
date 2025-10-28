@@ -1,0 +1,36 @@
+{
+  "session_id": "47a1fa77-f30e-4c3b-b6d3-bc9dc97bf1b9",
+  "slots": {
+    "_mode": "proposal"
+  },
+  "history": [
+    {
+      "user": "Hola Nacho, ¿cómo estás? Oye, pláticame qué hace Evolución i3.",
+      "bot": "¡Hola! Estoy muy bien, gracias por preguntar. Evolución i3 se dedica a ofrecer soluciones innovadoras en automatización, inteligencia artificial y CRM. Nuestro enfoque es ayudar a las empresas a optimizar sus procesos y mejorar la eficiencia mediante el uso de tecnología avanzada.\n\nNos especializamos en crear propuestas inteligentes que se adaptan a las necesidades específicas de cada negocio, permitiendo que nuestros clientes se concentren en lo que realmente importa: su crecimiento y satisfacción del cliente. ¿Hay algo en particular sobre nuestros servicios que te gustaría saber?"
+    },
+    {
+      "user": "Hola ¿tienes algun dato curioso?.",
+      "bot": "¡Hola! Claro, aquí tienes un dato curioso: ¿Sabías que el primer correo electrónico se envió en 1971? Fue enviado por Ray Tomlinson, un ingeniero que eligió el símbolo \"@\" para separar el nombre del usuario de la computadora a la que estaba conectado. Hoy en día, el correo electrónico es una herramienta esencial para nuestra comunicación diaria. ¡Increíble cómo ha evolucionado! Si quieres saber más sobre tecnología o algún tema relacionado, no dudes en decírmelo."
+    },
+    {
+      "user": "podemos platicar un rato?.",
+      "bot": "Perfecto, puedo prepararte una propuesta personalizada. Solo necesito algunos datos básicos para adaptarla. ¿Podrías decirme tu nombre?"
+    },
+    {
+      "user": "oye que tal esta la temperatura en los alpes",
+      "bot": "¿Podrías decirme tu nombre?"
+    },
+    {
+      "user": "lu",
+      "bot": "¿Podrías decirme tu nombre?"
+    },
+    {
+      "user": "hola",
+      "bot": "¿Podrías decirme tu nombre?"
+    },
+    {
+      "user": "hola",
+      "bot": "¿Podrías decirme tu nombre?"
+    }
+  ]
+}
